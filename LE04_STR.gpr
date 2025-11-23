@@ -1,0 +1,12 @@
+project LE04_STR is
+   for Source_Dirs use (".");
+   for Object_Dir  use "obj";
+   for Main use ("q01_one_task.adb",
+                 "q02_producer.adb",
+                 "q03_seq.adb",
+                 "q03_tasks.adb");
+
+   package Compiler is
+      for Default_Switches ("Ada") use ("-O0", "-gnatwa");
+   end Compiler;
+end LE04_STR;

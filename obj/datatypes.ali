@@ -1,0 +1,25 @@
+V "GNAT Lib v2021"
+A -O0
+A -gnatA
+A -gnatwa
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U datatypes%s		datatypes.ads		b2860bb0 NE OO PK
+
+D datatypes.ads		20251123004450 b2860bb0 datatypes%s
+D system.ads		20210520051136 2ffa5114 system%s
+G a e
+X 1 datatypes.ads
+1K9*DataTypes 6l5 6e14
+2I9*TemperatureValue<integer>
+3I9*PressureValue<integer>
+4E9*HeatingPosition 4e38
+4n30*On{4E9}
+4n34*Off{4E9}
+5I9*ValvePosition<integer>
+

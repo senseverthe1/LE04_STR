@@ -1,0 +1,40 @@
+V "GNAT Lib v2021"
+A -O0
+A -gnatA
+A -gnatwa
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U controlalgorithms%b	controlalgorithms.adb	06d0c29e NE OO PK
+
+U controlalgorithms%s	controlalgorithms.ads	002ad561 EE NE OO PK
+W datatypes%s		datatypes.ads		datatypes.ali
+
+D controlalgorithms.ads	20251123004514 b2acded1 controlalgorithms%s
+D controlalgorithms.adb	20251123151836 b47c1c4f controlalgorithms%b
+D datatypes.ads		20251123004450 b2860bb0 datatypes%s
+D system.ads		20210520051136 2ffa5114 system%s
+G a e
+G c Z s b [calculate_heating_setpoint controlalgorithms 4 14 none]
+G c Z s b [calculate_valve_setpoint controlalgorithms 7 14 none]
+X 1 controlalgorithms.ads
+3K9*ControlAlgorithms 9l5 9e22 2|2b14 20l5 20t22
+4U14*Calculate_Heating_Setpoint 5>7 5<30 2|4b14 12l8 12t34
+5i7 TV{3|2I9} 2|5b7 7r10
+5e30 HP{3|4E9} 2|5b30 8m10 10m10
+7U14*Calculate_Valve_Setpoint 8>7 8<27 2|14b14 18l8 18t32
+8i7 PV{3|3I9} 2|15b7 17r37
+8i27 VP{3|5I9} 2|15b27 17m7
+X 3 datatypes.ads
+1K9*DataTypes 1|1w6 1r21 3|6e14
+2I9*TemperatureValue<integer> 1|5r12 2|5r12
+3I9*PressureValue<integer> 1|8r12 2|15r12
+4E9*HeatingPosition 1|5r39 2|5r39 3|4e38
+4n30*On{4E9} 2|8r16
+4n34*Off{4E9} 2|10r16
+5I9*ValvePosition<integer> 1|8r36 2|15r36 17r13
+

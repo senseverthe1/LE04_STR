@@ -1,0 +1,146 @@
+V "GNAT Lib v2021"
+A -O0
+A -gnatA
+A -gnatwa
+A -mtune=generic
+A -march=x86-64
+P SS ZX
+
+RN
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U io%b			io.adb			de84c04e OO PK IU
+W ada%s			ada.ads			ada.ali
+W ada.numerics%s	a-numeri.ads		a-numeri.ali
+W ada.numerics.discrete_random%s
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W system%s		system.ads		system.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.random_numbers%s  s-rannum.adb		s-rannum.ali
+
+U io%s			io.ads			43a98b9f EE NE OO PK IU
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W datatypes%s		datatypes.ads		datatypes.ali
+
+D ada.ads		20210520051132 76789da1 ada%s
+D a-except.ads		20210520051128 946f3014 ada.exceptions%s
+D a-ioexce.ads		20210520051128 e4a01f64 ada.io_exceptions%s
+D a-numeri.ads		20210520051130 84bea7a3 ada.numerics%s
+D a-nudira.ads		20210520051130 5984dff3 ada.numerics.discrete_random%s
+D a-nudira.adb		20210520051130 0bfd6ec4 ada.numerics.discrete_random%b
+D a-stream.ads		20210520051130 119b8fb3 ada.streams%s
+D a-string.ads		20210520051130 90ac6797 ada.strings%s
+D a-sttebu.ads		20210520051130 18209c64 ada.strings.text_buffers%s
+D a-stuten.ads		20210520051130 808c40ad ada.strings.utf_encoding%s
+D a-tags.ads		20210520051130 9eaa38c6 ada.tags%s
+D a-textio.ads		20210520051130 aef4d56d ada.text_io%s
+D a-unccon.ads		20210520051130 0e9b276f ada.unchecked_conversion%s
+D datatypes.ads		20251123004450 b2860bb0 datatypes%s
+D interfac.ads		20210520051132 edec285f interfaces%s
+D i-cstrea.ads		20210520051132 e53d8b8e interfaces.c_streams%s
+D io.ads		20251123004940 f12f802f io%s
+D io.adb		20251123151846 d8db4aff io%b
+D system.ads		20210520051136 2ffa5114 system%s
+D s-conca2.ads		20210520051132 02a0d7d0 system.concat_2%s
+D s-crtl.ads		20210520051132 0ebbdb71 system.crtl%s
+D s-exctab.ads		20210520051132 54135002 system.exception_table%s
+D s-ficobl.ads		20210520051132 078245e4 system.file_control_block%s
+D s-imagei.ads		20210520051134 0d3f86a7 system.image_i%s
+D s-imageu.ads		20210520051134 525c30c6 system.image_u%s
+D s-imgint.ads		20210520051134 bdb6f5ec system.img_int%s
+D s-imguns.ads		20210520051134 0e4da2ac system.img_uns%s
+D s-parame.ads		20210520051134 4752c4cb system.parameters%s
+D s-putima.ads		20210520051134 4e095881 system.put_images%s
+D s-rannum.ads		20210520051134 c3978523 system.random_numbers%s
+D s-rannum.adb		20210520051134 2631917b system.random_numbers%b
+D s-ransee.ads		20210520051134 01a57b33 system.random_seed%s
+D s-secsta.ads		20210520051134 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20210520051134 a7318a92 system.soft_links%s
+D s-stache.ads		20210520051134 a37c21ec system.stack_checking%s
+D s-stalib.ads		20210520051134 472fbca8 system.standard_library%s
+D s-stoele.ads		20210520051134 2dc34a04 system.storage_elements%s
+D s-stoele.adb		20210520051134 ed88f8fb system.storage_elements%b
+D s-traent.ads		20210520051134 26a8d361 system.traceback_entries%s
+D s-unstyp.ads		20210520051134 2b077493 system.unsigned_types%s
+D s-valuns.ads		20210520051134 dac7b45d system.val_uns%s
+D s-valueu.ads		20210520051134 7b8fccf5 system.value_u%s
+D s-wchcon.ads		20210520051136 1b7d22d2 system.wch_con%s
+D unchconv.ads		20210520051136 ca2f9e18 unchecked_conversion%s
+G a e
+G c Z s b [read_temp io 4 14 none]
+G c Z s b [read_pressure io 5 14 none]
+G c Z s b [set_heating io 6 14 none]
+G c Z s b [set_valve io 7 14 none]
+G c Z s b [show_temp io 8 14 none]
+G c Z s b [show_pressure io 9 14 none]
+G c Z b b [random io__r_temp 52 13 5_4]
+G c Z b b [random io__r_temp 54 13 5_4]
+G c Z b b [reset io__r_temp 60 14 5_4]
+G c Z b b [reset io__r_temp 61 14 5_4]
+G c Z b b [save io__r_temp 67 14 5_4]
+G c Z b b [reset io__r_temp 68 14 5_4]
+G c Z b b [image io__r_temp 72 13 5_4]
+G c Z b b [value io__r_temp 73 13 5_4]
+G c Z b b [random io__r_pres 52 13 6_4]
+G c Z b b [random io__r_pres 54 13 6_4]
+G c Z b b [reset io__r_pres 60 14 6_4]
+G c Z b b [reset io__r_pres 61 14 6_4]
+G c Z b b [save io__r_pres 67 14 6_4]
+G c Z b b [reset io__r_pres 68 14 6_4]
+G c Z b b [image io__r_pres 72 13 6_4]
+G c Z b b [value io__r_pres 73 13 6_4]
+X 1 ada.ads
+16K9*Ada 20e8 18|1r6 1r31 2r6 5r26 6r26
+X 4 a-numeri.ads
+16K13*Numerics 35e17 18|2r10 5r30 6r30
+X 5 a-nudira.ads
+44k22*Discrete_Random 81e33 18|2w19 5r39 6r39
+50R9*Generator<30|65R9> 18|8r16[5] 9r16[6]
+52V13 Random{14|2I9} 18|13s20[5] 18s20[6]
+X 6 a-nudira.adb
+53V16 Random[30|86]{14|2I9} 31|402b13[18|5]
+65V16 Random[30|86]{14|3I9} 31|402b13[18|6]
+X 12 a-textio.ads
+58K13*Text_IO 725e16 18|1w10 1r35
+506U14*Put_Line 18|23s7 29s7 35s7 41s7
+X 14 datatypes.ads
+1K9*DataTypes 6e14 17|1w6 1r21
+2I9*TemperatureValue<integer> 17|4r38 8r34 18|5r56 11r34 33r30
+3I9*PressureValue<integer> 17|5r38 9r34 18|6r56 16r38 39r34
+4E9*HeatingPosition 4e38 17|6r34 18|21r32
+4n30*On{4E9} 18|24r18
+5I9*ValvePosition<integer> 17|7r34 18|27r30
+X 15 interfac.ads
+79M9*Unsigned_32
+82M9*Unsigned_64
+X 17 io.ads
+3K9*IO 10l5 10e7 18|4b14 44l5 44t7
+4U14*Read_Temp 4<29 18|11b14 14l8 14t17
+4i29 TV{14|2I9} 18|11b25 13m7
+5U14*Read_Pressure 5<29 18|16b14 19l8 19t21
+5i29 PV{14|3I9} 18|16b29 18m7
+6U14*Set_Heating 6>29 18|21b14 25l8 25t19
+6e29 HP{14|4E9} 18|21b27 24r13
+7U14*Set_Valve 7>29 18|27b14 31l8 31t17
+7i29 VP{14|5I9} 18|27b25 30r33
+8U14*Show_Temp 8>29 18|33b14 37l8 37t17
+8i29 TV{14|2I9} 18|33b25 36r33
+9U14*Show_Pressure 9>29 18|39b14 43l8 43t21
+9i29 PV{14|3I9} 18|39b29 42r33
+X 18 io.adb
+5K12 R_Temp[5|44] 8r9 13r13
+6K12 R_Pres[5|44] 9r9 18r13
+8r4 Gt{5|50R9[5]} 13r28
+9r4 Gp{5|50R9[6]} 18r28
+X 30 s-rannum.ads
+77V13*Random{15|79M9} 31|224i21
+78V13*Random{15|82M9} 31|224i21
+

@@ -1,0 +1,22 @@
+[GENERATED OBJECT FILE]
+b__q02_producer.o
+[PROJECT FILES]
+C:\Users\joaog\Downloads\le_04\LE04_STR.gpr
+20251123145154 6e0bcdc6f628632519247c182efd43df
+[BOUND OBJECT FILES]
+C:\Users\joaog\Downloads\le_04\obj\q02_producer.o
+[GENERATED SOURCE FILES]
+b__q02_producer.ads
+b__q02_producer.adb
+b__q02_producer.ali
+[RESULTING OPTIONS]
+-LC:\Users\joaog\Downloads\le_04\obj\
+-LC:\Users\joaog\Downloads\le_04\obj\
+-LC:/gnat/2021/lib/gcc/x86_64-w64-mingw32/10.3.1/adalib/
+-static
+-static-libgcc
+C:/gnat/2021/lib/gcc/x86_64-w64-mingw32/10.3.1/adalib/libgnarl.a
+C:/gnat/2021/lib/gcc/x86_64-w64-mingw32/10.3.1/adalib/libgnat.a
+-Xlinker
+--stack=0x200000,0x1000
+-mthreads
